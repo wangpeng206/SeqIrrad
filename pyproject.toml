@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seqirrad"
+version = "0.1.0"
+description = "Sequential geometrical ray tracing for irradiance verification"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  {name = "Peng Wang"}, {name = "Tong Yang"}, {name = "Lei Yang"}, {name = "Hongbo Xie"}
+]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "matplotlib>=3.8,<4"]
+keywords = ["geometrical optics", "ray tracing", "irradiance", "freeform optics"]
+
+[project.scripts]
+seqirrad = "seqirrad.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

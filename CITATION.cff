@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use SeqIrrad in a publication, please cite the software version used."
+type: software
+title: "SeqIrrad: Sequential Ray Tracing for Irradiance Verification"
+version: "0.1.0"
+license: MIT
+authors:
+  - given-names: Peng
+    family-names: Wang
+    affiliation: >-
+      Key Laboratory of Opto-electronic Information Technology, Ministry of Education,
+      School of Precision Instrument and Opto-electronics Engineering,
+      Tianjin University, Tianjin 300072, China
+  - given-names: Tong
+    family-names: Yang
+    affiliation: >-
+      Key Laboratory of Opto-electronic Information Technology, Ministry of Education,
+      School of Precision Instrument and Opto-electronics Engineering,
+      Tianjin University, Tianjin 300072, China
+  - given-names: Lei
+    family-names: Yang
+    affiliation: >-
+      Key Laboratory of Opto-electronic Information Technology, Ministry of Education,
+      School of Precision Instrument and Opto-electronics Engineering,
+      Tianjin University, Tianjin 300072, China
+  - given-names: Hongbo
+    family-names: Xie
+    affiliation: >-
+      Key Laboratory of Opto-electronic Information Technology, Ministry of Education,
+      School of Precision Instrument and Opto-electronics Engineering,
+      Tianjin University, Tianjin 300072, China
