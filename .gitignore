@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+results/
+# Locally supplied optical prescriptions and calculated ray archives
+*.npz
+*.npy
+*.mat
+*.step
+*.stp
+.env
